@@ -1,0 +1,5 @@
+1. Open the assessment page and confirm the interactive daily revenue chart is available.
+2. Read the Assignment ID displayed above the chart.
+3. Select each date button from D01 through D12 in order.
+4. For each selection, transcribe the exact whole-dollar revenue shown in the digit image below the chart. Do not infer values from the plotted position or axis buckets.
+5. Store the results as integer values keyed by the displayed date codes, and verify that all twelve dates are present.

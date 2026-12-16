@@ -1,1 +1,1 @@
-# ga6-night-chart
+# GA6 Night Chart Extraction
