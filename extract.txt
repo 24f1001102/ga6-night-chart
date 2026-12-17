@@ -1,5 +1,5 @@
 1. Open the assessment page and confirm the interactive daily revenue chart is available.
-2. Record the Assignment ID displayed above the chart.
-3. Select Week 1, click each date button, and transcribe the exact whole-dollar amount shown in its tooltip digit image.
-4. Select Week 2 and repeat for every date. Never infer values from bar heights, axis ticks, or bucket values.
-5. Enter each figure as an integer under its date code and confirm all chart dates D01 through D12 appear exactly once.
+2. Record the Assignment ID shown above the chart.
+3. Select Week 1, click each date button, and transcribe the exact whole-dollar amount shown in the tooltip digit image.
+4. Select Week 2 and repeat for every date. Do not estimate from bar heights, axis ticks, or bucket values.
+5. Record each figure as an integer keyed by date code and verify that all chart dates D01 through D12 are included exactly once.
