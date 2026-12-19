@@ -1,5 +1,5 @@
-1. Open the assessment page and confirm the interactive daily revenue chart is available; copy the Assignment ID shown above it.
-2. For each of the three date-range options (D01–D04, D05–D08, and D09–D12), select the range and activate each date button in sequence.
-3. For every date, transcribe the exact whole-dollar digits displayed in the tooltip image; do not estimate values from chart positions or axis labels.
-4. Store each amount as an integer under its date code, with no currency symbol, thousands separator, or decimal places.
-5. Verify that D01 through D12 are each present exactly once and that the recorded Assignment ID matches the page.
+1. Open the assessment page, confirm the interactive daily revenue chart is present, and record the Assignment ID shown above the chart.
+2. Select each date-range option in turn: D01–D04, D05–D08, then D09–D12.
+3. In each range, activate each date button and transcribe the exact whole-dollar digits from its tooltip image; never estimate from plotted position or axis markings.
+4. Record each value as an integer keyed by its date code, omitting currency symbols, thousands separators, and decimals.
+5. Check that D01–D12 each appear exactly once and that the Assignment ID matches the page.
